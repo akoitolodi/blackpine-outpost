@@ -1,0 +1,78 @@
+{
+  "name": "BlackpineOutpost",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": {
+        "FilteringEnabled": true
+      },
+      "Terrain": {
+        "$className": "Terrain",
+        "$properties": {
+          "Decoration": true
+        }
+      }
+    },
+    "MaterialService": {
+      "$className": "MaterialService",
+      "$properties": {
+        "Use2022Materials": true
+      }
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "LightingStyle": "Realistic",
+        "PrioritizeLightingQuality": true,
+        "GlobalShadows": true,
+        "ShadowSoftness": 0.28,
+        "ClockTime": 22.85,
+        "Brightness": 0.35,
+        "EnvironmentDiffuseScale": 0.85,
+        "EnvironmentSpecularScale": 1.0,
+        "ExposureCompensation": -0.2,
+        "Ambient": [0.0627, 0.0784, 0.102],
+        "OutdoorAmbient": [0.0941, 0.1176, 0.149],
+        "ColorShift_Top": [0.149, 0.1882, 0.2588],
+        "ColorShift_Bottom": [0.0471, 0.0627, 0.0784]
+      }
+    },
+    "SoundService": {
+      "$className": "SoundService",
+      "$properties": {
+        "AmbientReverb": "Forest"
+      }
+    },
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Modules": {
+        "$path": "src/shared"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$path": "src/server"
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$properties": {
+        "CameraMode": "LockFirstPerson",
+        "CameraMinZoomDistance": 0.5,
+        "CameraMaxZoomDistance": 0.5,
+        "EnableMouseLockOption": false,
+        "CharacterWalkSpeed": 11.0,
+        "CharacterUseJumpPower": true,
+        "CharacterJumpPower": 32.0
+      },
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$path": "src/client"
+      },
+      "StarterCharacterScripts": {
+        "$className": "StarterCharacterScripts",
+        "$path": "src/character"
+      }
+    }
+  }
+}
